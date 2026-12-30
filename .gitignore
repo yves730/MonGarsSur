@@ -1,0 +1,14 @@
+node_modules/
+.opencode/
+.nuxt/
+.output/
+.env
+.env.*
+!.env.example
+.supabase/
+supabase/.temp/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.local
